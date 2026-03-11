@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Memory Mosaic",
+    "slug": "memory-mosaic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "memorymosaic",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0f0f1a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.memorymosaic.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Memory Mosaic uses Google Photos Picker — no direct photo library access is required."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f1a"
+      },
+      "package": "com.memorymosaic.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}

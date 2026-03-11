@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+.env
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+build/
+*.log
+.env.local
+
+# Turbo
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude internal
+.claude/
